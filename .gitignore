@@ -1,0 +1,48 @@
+# Local runtime configuration and data
+config.json
+config.local.json
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+*.log
+.env
+.env.*
+!.env.example
+
+# Certificates and ACME material — never commit private keys
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+acme/
+letsencrypt/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.coverage
+htmlcov/
+
+# Packaging / testing
+dist/
+build/
+*.egg-info/
+tests/.tmp/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,14 @@
+{
+  "domain": "localhost",
+  "bind_host": "127.0.0.1",
+  "http_port": 8080,
+  "https_port": 8443,
+  "database": "./data/chat.db",
+  "static_dir": "./static",
+  "acme_root": "./data/acme",
+  "tls_cert": "./data/tls/fullchain.pem",
+  "tls_key": "./data/tls/privkey.pem",
+  "session_days": 7,
+  "registration_open": true,
+  "http_only_test": true
+}

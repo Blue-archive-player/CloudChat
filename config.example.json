@@ -1,0 +1,13 @@
+{
+  "domain": "chat.example.com",
+  "bind_host": "0.0.0.0",
+  "http_port": 80,
+  "https_port": 443,
+  "database": "/opt/cloudchat/data/chat.db",
+  "static_dir": "/opt/cloudchat/static",
+  "acme_root": "/var/www/acme",
+  "tls_cert": "/etc/cloudchat/tls/fullchain.pem",
+  "tls_key": "/etc/cloudchat/tls/privkey.pem",
+  "session_days": 7,
+  "registration_open": true
+}
